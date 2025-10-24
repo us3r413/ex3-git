@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-print("hello sad world")
-=======
-print("hello cruel world")
->>>>>>> branch
+print("hello pizza world")
